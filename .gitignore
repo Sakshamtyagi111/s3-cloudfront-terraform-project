@@ -1,0 +1,15 @@
+# 1. Ignore the file that caused your "Locked Process" error
+*.tfstate
+*.tfstate.backup
+*.tfstate.lock.info
+
+# 2. Ignore the large provider binaries
+.terraform/
+
+# 3. Ignore your personal variable values
+*.tfvars
+*.tfvars.json
+
+# 4. Ignore OS-specific junk
+.DS_Store
+Thumbs.db
